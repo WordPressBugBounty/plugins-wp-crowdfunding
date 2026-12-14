@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-02 09:58+0000\n"
+"POT-Creation-Date: 2026-12-09 07:38+0000\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -14,12 +14,52 @@ msgstr ""
 "X-Poedit-SourceCharset: UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: includes/Functions.php:488
+#: includes/Functions.php:609
 msgid "Your browser does not support the video tag."
 msgstr ""
 
-#: includes/Functions.php:874
+#. translators: %s: campaign title
+#: includes/Functions.php:909
+msgid "%s's Update"
+msgstr ""
+
+#: includes/Functions.php:995
 msgid "Campaign will be started within"
+msgstr ""
+
+#: includes/Functions.php:1357
+msgid "This campaign is not available."
+msgstr ""
+
+#: includes/Functions.php:1361
+msgid "This campaign is no longer accepting pledges."
+msgstr ""
+
+#: includes/Functions.php:1365, includes/Functions.php:1370, includes/Functions.php:1375
+msgid "Please enter a valid pledge amount."
+msgstr ""
+
+#. translators: %s: minimum pledge amount
+#: includes/Functions.php:1383
+msgid "The minimum pledge amount is %s."
+msgstr ""
+
+#. translators: %s: maximum pledge amount
+#: includes/Functions.php:1392
+msgid "The maximum pledge amount is %s."
+msgstr ""
+
+#: includes/Functions.php:1400
+msgid "The selected reward is not available."
+msgstr ""
+
+#: includes/Functions.php:1403
+msgid "The selected reward is no longer available."
+msgstr ""
+
+#. translators: %s: reward pledge amount
+#: includes/Functions.php:1410
+msgid "The selected reward requires a pledge of at least %s."
 msgstr ""
 
 #: includes/Gutenberg.php:70
@@ -52,6 +92,11 @@ msgstr ""
 
 #: includes/Initial_Setup.php:364
 msgid "Install WooCommerce"
+msgstr ""
+
+#. translators: %s: plugin name and version
+#: includes/Initial_Setup.php:420
+msgid "Installing Plugin: %s"
 msgstr ""
 
 #: includes/Initial_Setup.php:433
@@ -106,6 +151,10 @@ msgstr ""
 msgid "Not ready yet"
 msgstr ""
 
+#: includes/register_api_hook.php:17
+msgid "Product column"
+msgstr ""
+
 #: includes/register_api_hook.php:228, shortcode/Dashboard.php:133, includes/blocks/Dashboard.php:183
 msgid "Please log in first?"
 msgstr ""
@@ -146,7 +195,7 @@ msgstr ""
 msgid "Password"
 msgstr ""
 
-#: includes/register_api_hook.php:156, shortcode/Dashboard.php:61, includes/blocks/Dashboard.php:86, includes/woocommerce/dashboard/investment.php:45, includes/woocommerce/dashboard/investment.php:123, includes/woocommerce/dashboard/order.php:55, wpcftemplate/woocommerce/basic/include/tabs/rewards-sidebar-form.php:12
+#: includes/register_api_hook.php:156, shortcode/Dashboard.php:61, includes/blocks/Dashboard.php:86, includes/woocommerce/dashboard/investment.php:33, includes/woocommerce/dashboard/investment.php:111, includes/woocommerce/dashboard/order.php:34, wpcftemplate/woocommerce/basic/include/tabs/rewards-sidebar-form.php:12
 msgid "Rewards"
 msgstr ""
 
@@ -198,7 +247,7 @@ msgstr ""
 msgid "Put the campaign title here"
 msgstr ""
 
-#: includes/register_api_hook.php:356, shortcode/Submit_Form.php:125, settings/tabs/Tab_Fields.php:12, includes/woocommerce/dashboard/rewards.php:69
+#: includes/register_api_hook.php:356, shortcode/Submit_Form.php:125, settings/tabs/Tab_Fields.php:12, includes/woocommerce/dashboard/rewards.php:65
 msgid "Description"
 msgstr ""
 
@@ -258,23 +307,23 @@ msgstr ""
 msgid "Put the campaign video URL here"
 msgstr ""
 
-#: includes/register_api_hook.php:456, shortcode/Submit_Form.php:247, includes/woocommerce/Woocommerce.php:293, settings/tabs/Tab_Fields.php:66, wpcftemplate/woocommerce/basic/include/fund-raised.php:52
+#: includes/register_api_hook.php:456, shortcode/Submit_Form.php:247, includes/woocommerce/Woocommerce.php:299, settings/tabs/Tab_Fields.php:66, wpcftemplate/woocommerce/basic/include/fund-raised.php:52
 msgid "Campaign End Method"
 msgstr ""
 
-#: includes/register_api_hook.php:461, shortcode/Submit_Form.php:252, includes/woocommerce/Woocommerce.php:277, wpcftemplate/woocommerce/basic/include/fund-raised.php:42
+#: includes/register_api_hook.php:461, shortcode/Submit_Form.php:252, includes/woocommerce/Woocommerce.php:283, wpcftemplate/woocommerce/basic/include/fund-raised.php:42
 msgid "Target Goal"
 msgstr ""
 
-#: includes/register_api_hook.php:465, shortcode/Submit_Form.php:256, includes/woocommerce/Woocommerce.php:280, wpcftemplate/woocommerce/basic/include/fund-raised.php:44
+#: includes/register_api_hook.php:465, shortcode/Submit_Form.php:256, includes/woocommerce/Woocommerce.php:286, wpcftemplate/woocommerce/basic/include/fund-raised.php:44
 msgid "Target Date"
 msgstr ""
 
-#: includes/register_api_hook.php:469, shortcode/Submit_Form.php:260, includes/woocommerce/Woocommerce.php:283
+#: includes/register_api_hook.php:469, shortcode/Submit_Form.php:260, includes/woocommerce/Woocommerce.php:289
 msgid "Target Goal & Date"
 msgstr ""
 
-#: includes/register_api_hook.php:473, shortcode/Submit_Form.php:264, includes/woocommerce/Woocommerce.php:286, wpcftemplate/woocommerce/basic/include/fund-raised.php:48
+#: includes/register_api_hook.php:473, shortcode/Submit_Form.php:264, includes/woocommerce/Woocommerce.php:292, wpcftemplate/woocommerce/basic/include/fund-raised.php:48
 msgid "Campaign Never Ends"
 msgstr ""
 
@@ -282,7 +331,7 @@ msgstr ""
 msgid "Choose the stage when campaign will end"
 msgstr ""
 
-#: includes/register_api_hook.php:486, shortcode/Submit_Form.php:277, includes/woocommerce/Dashboard.php:172, settings/tabs/Tab_Fields.php:119
+#: includes/register_api_hook.php:486, shortcode/Submit_Form.php:277, includes/woocommerce/Dashboard.php:175, settings/tabs/Tab_Fields.php:119
 msgid "Start Date"
 msgstr ""
 
@@ -290,7 +339,7 @@ msgstr ""
 msgid "Campaign start date (dd-mm-yy)"
 msgstr ""
 
-#: includes/register_api_hook.php:497, shortcode/Submit_Form.php:288, includes/woocommerce/Dashboard.php:177, settings/tabs/Tab_Fields.php:128
+#: includes/register_api_hook.php:497, shortcode/Submit_Form.php:288, includes/woocommerce/Dashboard.php:180, settings/tabs/Tab_Fields.php:128
 msgid "End Date"
 msgstr ""
 
@@ -314,7 +363,7 @@ msgstr ""
 msgid "Maximum campaign funding amount"
 msgstr ""
 
-#: includes/register_api_hook.php:532, shortcode/Submit_Form.php:323, includes/woocommerce/Woocommerce.php:268, settings/tabs/Tab_Fields.php:164, addons/social-share/classes/Init.php:184, includes/woocommerce/dashboard/campaign.php:127, wpcftemplate/woocommerce/basic/include/fund-raised.php:18, wpcftemplate/woocommerce/basic/include/loop/funding_goal.php:9
+#: includes/register_api_hook.php:532, shortcode/Submit_Form.php:323, includes/woocommerce/Woocommerce.php:274, settings/tabs/Tab_Fields.php:164, addons/social-share/classes/Init.php:184, includes/woocommerce/dashboard/campaign.php:127, wpcftemplate/woocommerce/basic/include/fund-raised.php:18, wpcftemplate/woocommerce/basic/include/loop/funding_goal.php:9
 msgid "Funding Goal"
 msgstr ""
 
@@ -330,7 +379,7 @@ msgstr ""
 msgid "Recommended campaign funding amount"
 msgstr ""
 
-#: includes/register_api_hook.php:556, shortcode/Submit_Form.php:347, includes/woocommerce/Woocommerce.php:256
+#: includes/register_api_hook.php:556, shortcode/Submit_Form.php:347, includes/woocommerce/Woocommerce.php:262
 msgid "Predefined Pledge Amount"
 msgstr ""
 
@@ -354,7 +403,7 @@ msgstr ""
 msgid "Make contributors anonymous on the contributor table"
 msgstr ""
 
-#: includes/register_api_hook.php:594, shortcode/Submit_Form.php:384, includes/woocommerce/Woocommerce.php:294, includes/woocommerce/Woocommerce.php:330, includes/woocommerce/Woocommerce.php:331, settings/tabs/Tab_Fields.php:200
+#: includes/register_api_hook.php:594, shortcode/Submit_Form.php:384, includes/woocommerce/Woocommerce.php:300, includes/woocommerce/Woocommerce.php:336, includes/woocommerce/Woocommerce.php:337, settings/tabs/Tab_Fields.php:200
 msgid "Country"
 msgstr ""
 
@@ -366,7 +415,7 @@ msgstr ""
 msgid "Select your country"
 msgstr ""
 
-#: includes/register_api_hook.php:616, shortcode/Submit_Form.php:406, includes/woocommerce/Woocommerce.php:341, includes/woocommerce/Woocommerce.php:342, settings/tabs/Tab_Fields.php:209
+#: includes/register_api_hook.php:616, shortcode/Submit_Form.php:406, includes/woocommerce/Woocommerce.php:347, includes/woocommerce/Woocommerce.php:348, settings/tabs/Tab_Fields.php:209
 msgid "Location"
 msgstr ""
 
@@ -502,43 +551,43 @@ msgstr ""
 msgid "Submit campaign"
 msgstr ""
 
-#: includes/register_api_hook.php:882, shortcode/Registration.php:140, shortcode/Submit_Form.php:674, includes/blocks/Registration.php:226, includes/woocommerce/dashboard/contact.php:287, includes/woocommerce/dashboard/dashboard.php:119, includes/woocommerce/dashboard/password.php:39, includes/woocommerce/dashboard/profile.php:224
+#: includes/register_api_hook.php:882, shortcode/Registration.php:143, shortcode/Submit_Form.php:674, includes/blocks/Registration.php:229, includes/woocommerce/dashboard/contact.php:287, includes/woocommerce/dashboard/dashboard.php:119, includes/woocommerce/dashboard/password.php:39, includes/woocommerce/dashboard/profile.php:231
 msgid "Cancel"
 msgstr ""
 
-#: settings/Admin_Menu.php:151, settings/Admin_Menu.php:157
+#: settings/Admin_Menu.php:168, settings/Admin_Menu.php:174
 msgid "Add-ons"
 msgstr ""
 
-#: settings/Admin_Menu.php:153
+#: settings/Admin_Menu.php:170
 msgid "Add-ons <span class=\"dashicons dashicons-star-filled\" style=\"color:#ef450b\"/>"
 msgstr ""
 
-#: settings/Admin_Menu.php:165, settings/Admin_Menu.php:166
+#: settings/Admin_Menu.php:182, settings/Admin_Menu.php:183
 msgid "Settings"
 msgstr ""
 
-#: settings/Admin_Menu.php:185, settings/tabs/Tab_General.php:26
+#: settings/Admin_Menu.php:202, settings/tabs/Tab_General.php:26
 msgid "General Settings"
 msgstr ""
 
-#: settings/Admin_Menu.php:189
+#: settings/Admin_Menu.php:206
 msgid "Style"
 msgstr ""
 
-#: settings/Admin_Menu.php:193
+#: settings/Admin_Menu.php:210
 msgid "Field Settings"
 msgstr ""
 
-#: settings/Admin_Menu.php:201, settings/tabs/Tab_Woocommerce.php:17
+#: settings/Admin_Menu.php:218, settings/tabs/Tab_Woocommerce.php:17
 msgid "WooCommerce Settings"
 msgstr ""
 
-#: settings/Admin_Menu.php:214
+#: settings/Admin_Menu.php:231
 msgid "Settings have been Saved."
 msgstr ""
 
-#: settings/Admin_Menu.php:253
+#: settings/Admin_Menu.php:270
 msgid "Reset Settings"
 msgstr ""
 
@@ -546,7 +595,7 @@ msgstr ""
 msgid "You need to enable Stripe Connect and Wallet addons to facilitate the Withdrawal facility to the Campaign Creators!"
 msgstr ""
 
-#: shortcode/Donate.php:21, includes/blocks/Donate.php:72, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:182, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:125, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:67
+#: shortcode/Donate.php:21, includes/blocks/Donate.php:72, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:66
 msgid "Back Campaign"
 msgstr ""
 
@@ -558,123 +607,127 @@ msgstr ""
 msgid "Invalid Campaign ID"
 msgstr ""
 
-#: shortcode/Registration.php:30, includes/blocks/Registration.php:116
+#: shortcode/Registration.php:33, includes/blocks/Registration.php:119
 msgid "First Name"
 msgstr ""
 
-#: shortcode/Registration.php:32, includes/blocks/Registration.php:118
+#: shortcode/Registration.php:35, includes/blocks/Registration.php:121
 msgid "Enter First Name"
 msgstr ""
 
-#: shortcode/Registration.php:40, includes/blocks/Registration.php:126
+#: shortcode/Registration.php:43, includes/blocks/Registration.php:129
 msgid "Last Name"
 msgstr ""
 
-#: shortcode/Registration.php:42, includes/blocks/Registration.php:128
+#: shortcode/Registration.php:45, includes/blocks/Registration.php:131
 msgid "Enter Last Name"
 msgstr ""
 
-#: shortcode/Registration.php:50, includes/blocks/Registration.php:136
+#: shortcode/Registration.php:53, includes/blocks/Registration.php:139
 msgid "Username *"
 msgstr ""
 
-#: shortcode/Registration.php:52, includes/blocks/Registration.php:138
+#: shortcode/Registration.php:55, includes/blocks/Registration.php:141
 msgid "Enter Username"
 msgstr ""
 
-#: shortcode/Registration.php:60, includes/blocks/Registration.php:146
+#: shortcode/Registration.php:63, includes/blocks/Registration.php:149
 msgid "Password *"
 msgstr ""
 
-#: shortcode/Registration.php:62, includes/blocks/Registration.php:148
+#: shortcode/Registration.php:65, includes/blocks/Registration.php:151
 msgid "Enter Password"
 msgstr ""
 
-#: shortcode/Registration.php:69, includes/blocks/Registration.php:155
+#: shortcode/Registration.php:72, includes/blocks/Registration.php:158
 msgid "Email *"
 msgstr ""
 
-#: shortcode/Registration.php:71, includes/blocks/Registration.php:157
+#: shortcode/Registration.php:74, includes/blocks/Registration.php:160
 msgid "Enter Email"
 msgstr ""
 
-#: shortcode/Registration.php:79, includes/blocks/Registration.php:165
+#: shortcode/Registration.php:82, includes/blocks/Registration.php:168
 msgid "Website"
 msgstr ""
 
-#: shortcode/Registration.php:81, includes/blocks/Registration.php:167
+#: shortcode/Registration.php:84, includes/blocks/Registration.php:170
 msgid "Enter Website"
 msgstr ""
 
-#: shortcode/Registration.php:89, includes/blocks/Registration.php:175
+#: shortcode/Registration.php:92, includes/blocks/Registration.php:178
 msgid "Nickname"
 msgstr ""
 
-#: shortcode/Registration.php:91, includes/blocks/Registration.php:177
+#: shortcode/Registration.php:94, includes/blocks/Registration.php:180
 msgid "Enter Nickname"
 msgstr ""
 
-#: shortcode/Registration.php:99, includes/blocks/Registration.php:185
+#: shortcode/Registration.php:102, includes/blocks/Registration.php:188
 msgid "About / Bio"
 msgstr ""
 
-#: shortcode/Registration.php:101, includes/blocks/Registration.php:187
+#: shortcode/Registration.php:104, includes/blocks/Registration.php:190
 msgid "Enter About / Bio"
 msgstr ""
 
-#: shortcode/Registration.php:143, includes/blocks/Registration.php:229
+#: shortcode/Registration.php:146, includes/blocks/Registration.php:232
 msgid "Sign UP"
 msgstr ""
 
-#: shortcode/Registration.php:18, includes/blocks/Registration.php:104
+#: shortcode/Registration.php:21, includes/blocks/Registration.php:107
 msgid "You are already logged in."
 msgstr ""
 
-#: shortcode/Registration.php:160, includes/blocks/Registration.php:258, includes/woocommerce/Actions.php:209
+#: shortcode/Registration.php:18, shortcode/Registration.php:174, includes/blocks/Registration.php:104, includes/blocks/Registration.php:272
+msgid "Registration is currently disabled."
+msgstr ""
+
+#: shortcode/Registration.php:163, includes/blocks/Registration.php:261, includes/woocommerce/Actions.php:211
 msgid "Sorry, your status did not verify."
 msgstr ""
 
-#: shortcode/Registration.php:235, shortcode/Registration.php:219, includes/blocks/Registration.php:333, includes/blocks/Registration.php:317
+#: shortcode/Registration.php:248, shortcode/Registration.php:232, includes/blocks/Registration.php:346, includes/blocks/Registration.php:330
 msgid "ERROR"
 msgstr ""
 
-#: shortcode/Registration.php:210, includes/blocks/Registration.php:308
+#: shortcode/Registration.php:223, includes/blocks/Registration.php:321
 msgid "Registration complete."
 msgstr ""
 
-#: shortcode/Registration.php:254, includes/blocks/Registration.php:352
+#: shortcode/Registration.php:267, includes/blocks/Registration.php:365
 msgid "Required form field is missing"
 msgstr ""
 
-#: shortcode/Registration.php:258, includes/blocks/Registration.php:356
+#: shortcode/Registration.php:271, includes/blocks/Registration.php:369
 msgid "Username too short. At least 4 characters is required"
 msgstr ""
 
-#: shortcode/Registration.php:262, includes/blocks/Registration.php:360
+#: shortcode/Registration.php:275, includes/blocks/Registration.php:373
 msgid "Sorry, that username already exists!"
 msgstr ""
 
-#: shortcode/Registration.php:266, includes/blocks/Registration.php:364
+#: shortcode/Registration.php:279, includes/blocks/Registration.php:377
 msgid "Sorry, the username you entered is not valid"
 msgstr ""
 
-#: shortcode/Registration.php:270, includes/blocks/Registration.php:368
+#: shortcode/Registration.php:283, includes/blocks/Registration.php:381
 msgid "Password length must be greater than 6"
 msgstr ""
 
-#: shortcode/Registration.php:274, includes/blocks/Registration.php:372
+#: shortcode/Registration.php:287, includes/blocks/Registration.php:385
 msgid "Email is not valid"
 msgstr ""
 
-#: shortcode/Registration.php:278, includes/blocks/Registration.php:376
+#: shortcode/Registration.php:291, includes/blocks/Registration.php:389
 msgid "Email Already in use"
 msgstr ""
 
-#: shortcode/Registration.php:283, includes/blocks/Registration.php:381
+#: shortcode/Registration.php:296, includes/blocks/Registration.php:394
 msgid "Website is not a valid URL"
 msgstr ""
 
-#: shortcode/Search.php:18, shortcode/Search.php:24, includes/blocks/Search.php:68, includes/blocks/Search.php:72, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:208
+#: shortcode/Search.php:18, shortcode/Search.php:24, includes/blocks/Search.php:68, includes/blocks/Search.php:72, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:164
 msgid "Search"
 msgstr ""
 
@@ -710,7 +763,7 @@ msgstr ""
 msgid "Backed Campaigns"
 msgstr ""
 
-#: includes/woocommerce/Actions.php:42, includes/woocommerce/Actions.php:74, includes/woocommerce/Actions.php:126, includes/woocommerce/Actions.php:186
+#: includes/woocommerce/Actions.php:42, includes/woocommerce/Actions.php:74, includes/woocommerce/Actions.php:128, includes/woocommerce/Actions.php:188
 msgid "Sorry, your nonce did not verify."
 msgstr ""
 
@@ -718,11 +771,19 @@ msgstr ""
 msgid "Error updating, please try again."
 msgstr ""
 
-#: includes/woocommerce/Actions.php:65, includes/woocommerce/Actions.php:120
+#: includes/woocommerce/Actions.php:65, includes/woocommerce/Actions.php:122, includes/woocommerce/Actions.php:182, includes/woocommerce/Actions.php:242
 msgid "Successfully updated."
 msgstr ""
 
-#: includes/woocommerce/Actions.php:214
+#: includes/woocommerce/Actions.php:202
+msgid "Password successfully updated."
+msgstr ""
+
+#: includes/woocommerce/Actions.php:205
+msgid "Error updating, please try again"
+msgstr ""
+
+#: includes/woocommerce/Actions.php:216
 msgid "You are not allowed to update this campaign."
 msgstr ""
 
@@ -742,35 +803,40 @@ msgstr ""
 msgid "WP Crowdfunding will not work properly if you activate it from network, please deactivate from network and activate again from individual site admin."
 msgstr ""
 
-#: includes/woocommerce/Base.php:196
+#. translators: %s: Themeum link
+#: includes/woocommerce/Base.php:198
 msgid "Thank you for raise funds with <strong>WP Crowdfunding</strong> by %s."
 msgstr ""
 
-#: includes/woocommerce/Base.php:188
+#: includes/woocommerce/Base.php:190
 msgid "If you like <strong>WP Crowdfunding</strong> please leave us a 5-stars %s rating. A huge thanks in advance!"
 msgstr ""
 
-#: includes/woocommerce/Base.php:188
+#: includes/woocommerce/Base.php:190
 msgid "Thanks :)"
 msgstr ""
 
-#: includes/woocommerce/Common.php:44, includes/woocommerce/Common.php:55, includes/woocommerce/Common.php:113, includes/woocommerce/Dashboard.php:278
+#: includes/woocommerce/Common.php:44, includes/woocommerce/Common.php:55, includes/woocommerce/Common.php:123, includes/woocommerce/Dashboard.php:309
 msgid "Please Sign In first"
 msgstr ""
 
-#: includes/woocommerce/Common.php:75
+#: includes/woocommerce/Common.php:69, includes/woocommerce/Dashboard.php:298, addons/social-share/classes/Init.php:232, wpcftemplate/woocommerce/basic/wpneo-functions.php:82
+msgid "Invalid request!"
+msgstr ""
+
+#: includes/woocommerce/Common.php:85
 msgid "Campaign already loved"
 msgstr ""
 
-#: includes/woocommerce/Common.php:89
+#: includes/woocommerce/Common.php:99
 msgid "Loved campaign"
 msgstr ""
 
-#: includes/woocommerce/Common.php:102
+#: includes/woocommerce/Common.php:112
 msgid "Invalid Request"
 msgstr ""
 
-#: includes/woocommerce/Common.php:145
+#: includes/woocommerce/Common.php:155
 msgid "Campaign has been deleted"
 msgstr ""
 
@@ -794,91 +860,95 @@ msgstr ""
 msgid "Total Donation Raised"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:114
+#: includes/woocommerce/Dashboard.php:117
 msgid "Owner"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:150
+#: includes/woocommerce/Dashboard.php:153
 msgid "Campaign Summary"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:162
+#: includes/woocommerce/Dashboard.php:165
 msgid "By"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:182, includes/woocommerce/dashboard/dashboard-campaign.php:90
+#: includes/woocommerce/Dashboard.php:185, includes/woocommerce/dashboard/dashboard-campaign.php:90
 msgid "Goal"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:187
+#: includes/woocommerce/Dashboard.php:190
 msgid "Raised"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:201, addons/social-share/classes/Init.php:164, wpcftemplate/woocommerce/basic/include/fund_raised_percent.php:7, wpcftemplate/woocommerce/basic/include/loop/fund_raised_percent.php:7
+#: includes/woocommerce/Dashboard.php:204, addons/social-share/classes/Init.php:164, wpcftemplate/woocommerce/basic/include/fund_raised_percent.php:7, wpcftemplate/woocommerce/basic/include/loop/fund_raised_percent.php:7
 msgid "Raised Percent"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:222, includes/woocommerce/Dashboard.php:348, includes/woocommerce/Reward.php:353, includes/woocommerce/Reward.php:372, includes/woocommerce/Woocommerce.php:144
+#: includes/woocommerce/Dashboard.php:233, includes/woocommerce/Dashboard.php:378, includes/woocommerce/Reward.php:354, includes/woocommerce/Reward.php:373, includes/woocommerce/Woocommerce.php:150
 msgid "Selected Reward"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:267, wpcftemplate/woocommerce/basic/wpneo-functions.php:60
-msgid "Invalid request!"
-msgstr ""
-
-#: includes/woocommerce/Dashboard.php:293
+#: includes/woocommerce/Dashboard.php:324
 msgid "Invalid order."
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:304
+#: includes/woocommerce/Dashboard.php:335
 msgid "You are not allowed to view this order."
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:311
+#: includes/woocommerce/Dashboard.php:342
 msgid "Order ID"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:312
+#: includes/woocommerce/Dashboard.php:343
 msgid "Order Date"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:313
+#: includes/woocommerce/Dashboard.php:344
 msgid "Order Status"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:366
+#: includes/woocommerce/Dashboard.php:348
+msgid "Product"
+msgstr ""
+
+#: includes/woocommerce/Dashboard.php:349, includes/woocommerce/dashboard/dashboard-campaign.php:84, includes/woocommerce/dashboard/investment.php:32, includes/woocommerce/dashboard/order.php:33
+msgid "Total"
+msgstr ""
+
+#: includes/woocommerce/Dashboard.php:396
 msgid "Subtotal:"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:371
+#: includes/woocommerce/Dashboard.php:401
 msgid "Payments Method:"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:376
+#: includes/woocommerce/Dashboard.php:406
 msgid "Total:"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:383
+#: includes/woocommerce/Dashboard.php:413
 msgid "Customer details"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:387, woocommerce/emails/email-order-details.php:80
+#: includes/woocommerce/Dashboard.php:417, woocommerce/emails/email-order-details.php:80
 msgid "Note:"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:393, includes/woocommerce/dashboard/contact.php:270, includes/woocommerce/dashboard/dashboard.php:59, includes/woocommerce/dashboard/profile.php:112
+#: includes/woocommerce/Dashboard.php:423, includes/woocommerce/dashboard/contact.php:270, includes/woocommerce/dashboard/dashboard.php:59, includes/woocommerce/dashboard/profile.php:112
 msgid "Email:"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:399
+#: includes/woocommerce/Dashboard.php:429
 msgid "Phone:"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:406
+#: includes/woocommerce/Dashboard.php:436
 msgid "Billing Address:"
 msgstr ""
 
-#: includes/woocommerce/Dashboard.php:408
+#: includes/woocommerce/Dashboard.php:438
 msgid "N/A"
 msgstr ""
 
@@ -946,15 +1016,15 @@ msgstr ""
 msgid "+ Add Reward"
 msgstr ""
 
-#: includes/woocommerce/Reward.php:359, includes/woocommerce/Reward.php:376, includes/woocommerce/Woocommerce.php:1038
+#: includes/woocommerce/Reward.php:360, includes/woocommerce/Reward.php:377, includes/woocommerce/Woocommerce.php:1242
 msgid "Amount"
 msgstr ""
 
-#: includes/woocommerce/Reward.php:359
+#: includes/woocommerce/Reward.php:360
 msgid ", Delivery"
 msgstr ""
 
-#: includes/woocommerce/Reward.php:377
+#: includes/woocommerce/Reward.php:378
 msgid "Delivery"
 msgstr ""
 
@@ -1006,6 +1076,7 @@ msgstr ""
 msgid "Backer List"
 msgstr ""
 
+#. translators: %d: number of reviews
 #: includes/woocommerce/Template_Hooks.php:169
 msgid "Reviews (%d)"
 msgstr ""
@@ -1026,216 +1097,249 @@ msgstr ""
 msgid "Select a theme"
 msgstr ""
 
-#: includes/woocommerce/Widget.php:99
+#: includes/woocommerce/Widget.php:11, includes/woocommerce/Widget.php:70
 msgid "Latest Backers"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:115
+#: includes/woocommerce/Widget.php:12
+msgid "Latest Backers of Crowdfunding"
+msgstr ""
+
+#: includes/woocommerce/Widget.php:74
+msgid "Title:"
+msgstr ""
+
+#: includes/woocommerce/Widget.php:78
+msgid "Number:"
+msgstr ""
+
+#: includes/woocommerce/Woocommerce.php:118
 msgid "Pay Now"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:113
+#: includes/woocommerce/Woocommerce.php:116
 msgid "Back Campaign Now"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:146
+#: includes/woocommerce/Woocommerce.php:152
 msgid "Amount: "
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:147
+#: includes/woocommerce/Woocommerce.php:153
 msgid "Delivery: "
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:148
+#: includes/woocommerce/Woocommerce.php:154
 msgid "Reward Details: "
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:159, includes/woocommerce/Woocommerce.php:902
+#: includes/woocommerce/Woocommerce.php:165, includes/woocommerce/Woocommerce.php:1097
 msgid "Crowdfunding"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:189
+#: includes/woocommerce/Woocommerce.php:195
 msgid "Video Url"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:190
+#: includes/woocommerce/Woocommerce.php:196
 msgid "Video url"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:191
+#: includes/woocommerce/Woocommerce.php:197
 msgid "Enter a video url to show your video in campaign details page"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:199
+#: includes/woocommerce/Woocommerce.php:205
 msgid "Start date"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:200
+#: includes/woocommerce/Woocommerce.php:206
 msgid "Start time of this campaign"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:201
+#: includes/woocommerce/Woocommerce.php:207
 msgid "Enter start of this campaign"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:208
+#: includes/woocommerce/Woocommerce.php:214
 msgid "End date"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:209
+#: includes/woocommerce/Woocommerce.php:215
 msgid "End time of this campaign"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:210
+#: includes/woocommerce/Woocommerce.php:216
 msgid "Enter end time of this campaign"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:220, includes/woocommerce/Woocommerce.php:221
+#: includes/woocommerce/Woocommerce.php:226, includes/woocommerce/Woocommerce.php:227
 msgid "Minimum Price"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:222
+#: includes/woocommerce/Woocommerce.php:228
 msgid "Enter the minimum price"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:232, includes/woocommerce/Woocommerce.php:233
+#: includes/woocommerce/Woocommerce.php:238, includes/woocommerce/Woocommerce.php:239
 msgid "Maximum Price"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:234
+#: includes/woocommerce/Woocommerce.php:240
 msgid "Enter the maximum price"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:244, includes/woocommerce/Woocommerce.php:245
+#: includes/woocommerce/Woocommerce.php:250, includes/woocommerce/Woocommerce.php:251
 msgid "Recommended Price"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:246
+#: includes/woocommerce/Woocommerce.php:252
 msgid "Enter the recommended price"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:257
+#: includes/woocommerce/Woocommerce.php:263
 msgid "10,20,30,40"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:258
+#: includes/woocommerce/Woocommerce.php:264
 msgid "Predefined amount allow you to place the amount in donate box by click, example: <code>10,20,30,40</code>"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:269
+#: includes/woocommerce/Woocommerce.php:275
 msgid "Funding goal"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:270
+#: includes/woocommerce/Woocommerce.php:276
 msgid "Enter the funding goal"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:304
+#: includes/woocommerce/Woocommerce.php:310
 msgid "Show Contributor Table"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:306
+#: includes/woocommerce/Woocommerce.php:312
 msgid "Enable this option to display the contributors for this Campaign"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:314
+#: includes/woocommerce/Woocommerce.php:320
 msgid "Mark Contributors as Anonymous"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:316
+#: includes/woocommerce/Woocommerce.php:322
 msgid "Enable this option to display the contributors Name as Anonymous for this Campaign"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:343
+#: includes/woocommerce/Woocommerce.php:349
 msgid "Location of this campaign"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:352
+#: includes/woocommerce/Woocommerce.php:358
 msgid "Campaign Update Status"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:376, includes/woocommerce/Woocommerce.php:416, includes/woocommerce/dashboard/investment.php:42, includes/woocommerce/dashboard/order.php:52, includes/woocommerce/dashboard/update.php:31, includes/woocommerce/dashboard/update.php:51, includes/woocommerce/dashboard/update.php:94, wpcftemplate/woocommerce/basic/include/tabs/baker-list-tab.php:14
+#: includes/woocommerce/Woocommerce.php:382, includes/woocommerce/Woocommerce.php:422, includes/woocommerce/dashboard/investment.php:30, includes/woocommerce/dashboard/order.php:31, includes/woocommerce/dashboard/update.php:31, includes/woocommerce/dashboard/update.php:51, includes/woocommerce/dashboard/update.php:94, wpcftemplate/woocommerce/basic/include/tabs/baker-list-tab.php:14
 msgid "Date"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:387, includes/woocommerce/Woocommerce.php:427, includes/woocommerce/dashboard/update.php:35, includes/woocommerce/dashboard/update.php:36, includes/woocommerce/dashboard/update.php:55, includes/woocommerce/dashboard/update.php:56
+#: includes/woocommerce/Woocommerce.php:393, includes/woocommerce/Woocommerce.php:433, includes/woocommerce/dashboard/update.php:35, includes/woocommerce/dashboard/update.php:36, includes/woocommerce/dashboard/update.php:55, includes/woocommerce/dashboard/update.php:56
 msgid "Update Title"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:390, includes/woocommerce/Woocommerce.php:430
+#: includes/woocommerce/Woocommerce.php:396, includes/woocommerce/Woocommerce.php:436
 msgid "Update title"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:397, includes/woocommerce/dashboard/update.php:39, includes/woocommerce/dashboard/update.php:40, includes/woocommerce/dashboard/update.php:59, includes/woocommerce/dashboard/update.php:60
+#: includes/woocommerce/Woocommerce.php:403, includes/woocommerce/dashboard/update.php:39, includes/woocommerce/dashboard/update.php:40, includes/woocommerce/dashboard/update.php:59, includes/woocommerce/dashboard/update.php:60
 msgid "Update Details"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:400
+#: includes/woocommerce/Woocommerce.php:406
 msgid "Update details"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:404, includes/woocommerce/Woocommerce.php:447, includes/woocommerce/dashboard/update.php:42, includes/woocommerce/dashboard/update.php:62
+#: includes/woocommerce/Woocommerce.php:410, includes/woocommerce/Woocommerce.php:453, includes/woocommerce/dashboard/update.php:42, includes/woocommerce/dashboard/update.php:62
 msgid "Remove"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:454
+#: includes/woocommerce/Woocommerce.php:460
 msgid "+ Add Update"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:557
+#: includes/woocommerce/Woocommerce.php:567
 msgid "This campaign has been end"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:793
+#: includes/woocommerce/Woocommerce.php:564
+msgid "Donate now"
+msgstr ""
+
+#: includes/woocommerce/Woocommerce.php:979
 msgid "Make me anonymous"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:860
+#: includes/woocommerce/Woocommerce.php:1036, includes/woocommerce/Woocommerce.php:1063
+msgid "Mark as Crowdfunding Category"
+msgstr ""
+
+#: includes/woocommerce/Woocommerce.php:1039, includes/woocommerce/Woocommerce.php:1066
+msgid "This check mark allow you to detect crowdfunding specific category,"
+msgstr ""
+
+#: includes/woocommerce/Woocommerce.php:1051
 msgid "Is Crowdfunding Category"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:911
+#: includes/woocommerce/Woocommerce.php:1106
 msgid "Yes"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:951
+#: includes/woocommerce/Woocommerce.php:1146
 msgid "Date expired"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:961
+#. translators: %s: number of days
+#: includes/woocommerce/Woocommerce.php:1148
+msgid "%s days remaining"
+msgstr ""
+
+#: includes/woocommerce/Woocommerce.php:1156
 msgid "Location: "
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:967
+#: includes/woocommerce/Woocommerce.php:1162
 msgid "Funding Goal: "
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:973
+#: includes/woocommerce/Woocommerce.php:1168
 msgid "Raised: "
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:980
+#: includes/woocommerce/Woocommerce.php:1175
 msgid "Funded percent: "
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:1006
+#: includes/woocommerce/Woocommerce.php:1202
 msgid "Backed User"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:1067
+#: includes/woocommerce/Woocommerce.php:1270
 msgid "Sorry, no posts matched your criteria."
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:1035
+#: includes/woocommerce/Woocommerce.php:1239
 msgid "ID"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:1036, wpcftemplate/woocommerce/basic/include/tabs/baker-list-tab.php:12
+#: includes/woocommerce/Woocommerce.php:1240, wpcftemplate/woocommerce/basic/include/tabs/baker-list-tab.php:12
 msgid "Name"
 msgstr ""
 
-#: includes/woocommerce/Woocommerce.php:1037, settings/view/Addons.php:130
+#: includes/woocommerce/Woocommerce.php:1241, settings/view/Addons.php:131
 msgid "Email"
+msgstr ""
+
+#: includes/woocommerce/Woocommerce.php:1251, wpcftemplate/woocommerce/basic/include/tabs/baker-list-tab.php:36
+msgid "Anonymous"
 msgstr ""
 
 #: settings/tabs/Tab_Fields.php:11, settings/tabs/Tab_Fields.php:20, settings/tabs/Tab_Fields.php:29, settings/tabs/Tab_Fields.php:38, settings/tabs/Tab_Fields.php:47, settings/tabs/Tab_Fields.php:56, settings/tabs/Tab_Fields.php:65, settings/tabs/Tab_Fields.php:78, settings/tabs/Tab_Fields.php:87, settings/tabs/Tab_Fields.php:96, settings/tabs/Tab_Fields.php:105, settings/tabs/Tab_Fields.php:118, settings/tabs/Tab_Fields.php:127, settings/tabs/Tab_Fields.php:136, settings/tabs/Tab_Fields.php:145, settings/tabs/Tab_Fields.php:154, settings/tabs/Tab_Fields.php:163, settings/tabs/Tab_Fields.php:172, settings/tabs/Tab_Fields.php:181, settings/tabs/Tab_Fields.php:190, settings/tabs/Tab_Fields.php:199, settings/tabs/Tab_Fields.php:208, settings/tabs/Tab_Fields.php:221, settings/tabs/Tab_Fields.php:230, settings/tabs/Tab_Fields.php:239, settings/tabs/Tab_Fields.php:248, settings/tabs/Tab_Fields.php:257, settings/tabs/Tab_Fields.php:269, settings/tabs/Tab_Woocommerce.php:28, settings/tabs/Tab_Woocommerce.php:47, settings/tabs/Tab_Woocommerce.php:81, settings/tabs/Tab_Woocommerce.php:202, settings/tabs/Tab_Woocommerce.php:215
@@ -1360,6 +1464,38 @@ msgstr ""
 
 #: settings/tabs/Tab_General.php:116
 msgid "Redirect URL for User Registration Success"
+msgstr ""
+
+#: settings/tabs/Tab_General.php:124
+msgid "User Registration"
+msgstr ""
+
+#: settings/tabs/Tab_General.php:125
+msgid "Allow visitors to register through the WP Crowdfunding registration form"
+msgstr ""
+
+#: settings/tabs/Tab_General.php:133
+msgid "Backed User Tab"
+msgstr ""
+
+#: settings/tabs/Tab_General.php:134
+msgid "Show the \"Backed User\" tab with backer names, emails and pledge amounts on campaign product pages. Everyone who can view the campaign can see it."
+msgstr ""
+
+#: settings/tabs/Tab_General.php:142
+msgid "Backed User Email"
+msgstr ""
+
+#: settings/tabs/Tab_General.php:143
+msgid "Show each backer's email address in the \"Backed User\" tab on campaign product pages"
+msgstr ""
+
+#: settings/tabs/Tab_General.php:151
+msgid "Backed User Pledge Amount"
+msgstr ""
+
+#: settings/tabs/Tab_General.php:152
+msgid "Show each backer's pledge amount in the \"Backed User\" tab on campaign product pages"
 msgstr ""
 
 #: settings/tabs/Tab_Style.php:8
@@ -1570,68 +1706,69 @@ msgstr ""
 msgid "Enable Tax in Crowdfunding Products"
 msgstr ""
 
-#: settings/view/Addons.php:3
+#: settings/view/Addons.php:4
 msgid "Addons List"
 msgstr ""
 
-#: settings/view/Addons.php:122
+#: settings/view/Addons.php:123
 msgid "2Checkout"
 msgstr ""
 
-#: settings/view/Addons.php:123
+#: settings/view/Addons.php:124
 msgid "Offer 2Checkout.com payment gateway option for all transactions."
 msgstr ""
 
-#: settings/view/Addons.php:126
+#: settings/view/Addons.php:127
 msgid "Authorize.Net"
 msgstr ""
 
-#: settings/view/Addons.php:127
+#: settings/view/Addons.php:128
 msgid "Provide Authorize.net payment gateway option for users."
 msgstr ""
 
-#: settings/view/Addons.php:131
+#: settings/view/Addons.php:132
 msgid "Connect with users through customizable email templates using Email addon."
 msgstr ""
 
-#: settings/view/Addons.php:134
+#: settings/view/Addons.php:135
 msgid "reCAPTCHA"
 msgstr ""
 
-#: settings/view/Addons.php:135
+#: settings/view/Addons.php:136
 msgid "Secure your site from bots and other identity threats with reCAPTCHA."
 msgstr ""
 
-#: settings/view/Addons.php:138
+#: settings/view/Addons.php:139
 msgid "Reports"
 msgstr ""
 
-#: settings/view/Addons.php:139
+#: settings/view/Addons.php:140
 msgid "Get detailed analytics & stats using advanced filters with powerful reports."
 msgstr ""
 
-#: settings/view/Addons.php:142
+#: settings/view/Addons.php:143
 msgid "Stripe connect"
 msgstr ""
 
-#: settings/view/Addons.php:143
+#: settings/view/Addons.php:144
 msgid "Enable Stripe Connect payment gateways to boost donations of your campaigns."
 msgstr ""
 
-#: settings/view/Addons.php:146
+#: settings/view/Addons.php:147
 msgid "Wallet"
 msgstr ""
 
-#: settings/view/Addons.php:147
+#: settings/view/Addons.php:148
 msgid "Support native payment system for all donations using the native wallet addon."
 msgstr ""
 
-#: settings/view/Addons.php:181
+#: settings/view/Addons.php:182
 msgid "Buy Now"
 msgstr ""
 
-#: settings/view/Reward_Meta.php:19
-msgid "Amount : %s, Delivery : %s"
+#. translators: 1: pledge amount, 2: delivery month and year
+#: settings/view/Reward_Meta.php:21
+msgid "Amount : %1$s, Delivery : %2$s"
 msgstr ""
 
 #. translators: %1$s: Order number, %2$s: Customer full name.
@@ -1644,6 +1781,7 @@ msgstr ""
 msgid "Payment for donation #%1$s from %2$s has failed. The donation was as follows:"
 msgstr ""
 
+#. translators: %s: customer name
 #: woocommerce/emails/admin-new-order.php:44
 msgid "You’ve received the following order from %s:"
 msgstr ""
@@ -1744,15 +1882,19 @@ msgstr ""
 msgid "Days to go"
 msgstr ""
 
-#: addons/social-share/classes/Init.php:209, includes/woocommerce/dashboard/campaign.php:120, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:215, wpcftemplate/woocommerce/basic/include/loop/fund_raised.php:12
+#: addons/social-share/classes/Init.php:209, includes/woocommerce/dashboard/campaign.php:120, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:171, wpcftemplate/woocommerce/basic/include/loop/fund_raised.php:12
 msgid "Fund Raised"
 msgstr ""
 
-#: addons/social-share/classes/Init.php:240
+#: addons/social-share/classes/Init.php:233
+msgid "Something went wrong!"
+msgstr ""
+
+#: addons/social-share/classes/Init.php:238
 msgid "Embed Code"
 msgstr ""
 
-#: addons/social-share/classes/Init.php:245
+#: addons/social-share/classes/Init.php:244
 msgid "Copy this code and paste inside your content."
 msgstr ""
 
@@ -1836,7 +1978,7 @@ msgstr ""
 msgid "Created Time"
 msgstr ""
 
-#: includes/woocommerce/dashboard/bookmark.php:34, includes/woocommerce/dashboard/rewards.php:40
+#: includes/woocommerce/dashboard/bookmark.php:34, includes/woocommerce/dashboard/rewards.php:38
 msgid "Action"
 msgstr ""
 
@@ -1844,7 +1986,7 @@ msgstr ""
 msgid "Created at"
 msgstr ""
 
-#: includes/woocommerce/dashboard/bookmark.php:45, includes/woocommerce/dashboard/campaign.php:43, includes/woocommerce/dashboard/investment.php:133, includes/woocommerce/dashboard/order.php:131, includes/woocommerce/dashboard/order.php:98
+#: includes/woocommerce/dashboard/bookmark.php:45, includes/woocommerce/dashboard/campaign.php:43, includes/woocommerce/dashboard/investment.php:121, includes/woocommerce/dashboard/order.php:107, includes/woocommerce/dashboard/order.php:77
 msgid "View"
 msgstr ""
 
@@ -1856,7 +1998,7 @@ msgstr ""
 msgid "Update"
 msgstr ""
 
-#: includes/woocommerce/dashboard/campaign.php:90, includes/woocommerce/dashboard/contact.php:286, includes/woocommerce/dashboard/dashboard.php:118, includes/woocommerce/dashboard/profile.php:223
+#: includes/woocommerce/dashboard/campaign.php:90, includes/woocommerce/dashboard/contact.php:286, includes/woocommerce/dashboard/dashboard.php:118, includes/woocommerce/dashboard/profile.php:230
 msgid "Edit"
 msgstr ""
 
@@ -1912,12 +2054,8 @@ msgstr ""
 msgid "Telephone:"
 msgstr ""
 
-#: includes/woocommerce/dashboard/contact.php:288, includes/woocommerce/dashboard/dashboard.php:120, includes/woocommerce/dashboard/password.php:40, includes/woocommerce/dashboard/profile.php:225, includes/woocommerce/dashboard/update.php:77
+#: includes/woocommerce/dashboard/contact.php:288, includes/woocommerce/dashboard/dashboard.php:120, includes/woocommerce/dashboard/password.php:40, includes/woocommerce/dashboard/profile.php:232, includes/woocommerce/dashboard/update.php:77
 msgid "Save"
-msgstr ""
-
-#: includes/woocommerce/dashboard/dashboard-campaign.php:84, includes/woocommerce/dashboard/investment.php:44, includes/woocommerce/dashboard/order.php:54
-msgid "Total"
 msgstr ""
 
 #: includes/woocommerce/dashboard/dashboard.php:45
@@ -1940,38 +2078,38 @@ msgstr ""
 msgid "Payment Info"
 msgstr ""
 
-#: includes/woocommerce/dashboard/investment.php:41, includes/woocommerce/dashboard/order.php:51, includes/woocommerce/dashboard/rewards.php:38
+#: includes/woocommerce/dashboard/investment.php:29, includes/woocommerce/dashboard/order.php:30, includes/woocommerce/dashboard/rewards.php:36
 msgid "Order"
 msgstr ""
 
-#: includes/woocommerce/dashboard/investment.php:43, includes/woocommerce/dashboard/order.php:53
+#: includes/woocommerce/dashboard/investment.php:31, includes/woocommerce/dashboard/order.php:32
 msgid "Status"
 msgstr ""
 
-#: includes/woocommerce/dashboard/investment.php:46, includes/woocommerce/dashboard/order.php:56
+#: includes/woocommerce/dashboard/investment.php:34, includes/woocommerce/dashboard/order.php:35
 msgid "Actions"
 msgstr ""
 
-#: includes/woocommerce/dashboard/investment.php:144
+#: includes/woocommerce/dashboard/investment.php:132
 msgid "Sorry, No Backed Campaigns Data Found."
 msgstr ""
 
-#: includes/woocommerce/dashboard/investment.php:97, includes/woocommerce/dashboard/order.php:107
-msgid "%s for %s item"
-msgid_plural "%s for %s items"
+#: includes/woocommerce/dashboard/investment.php:85, includes/woocommerce/dashboard/order.php:86
+msgid "%1$s for %2$s item"
+msgid_plural "%1$s for %2$s items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/woocommerce/dashboard/investment.php:87, includes/woocommerce/dashboard/order.php:95
+#: includes/woocommerce/dashboard/investment.php:75, includes/woocommerce/dashboard/order.php:74
 msgctxt "hash before order number"
 msgid "#"
 msgstr ""
 
-#: includes/woocommerce/dashboard/order.php:142
+#: includes/woocommerce/dashboard/order.php:118
 msgid "Sorry, No Pledges Received Data Found."
 msgstr ""
 
-#: includes/woocommerce/dashboard/order.php:124
+#: includes/woocommerce/dashboard/order.php:100
 msgid "Rewards "
 msgstr ""
 
@@ -2011,7 +2149,7 @@ msgstr ""
 msgid "User Bio:"
 msgstr ""
 
-#: includes/woocommerce/dashboard/profile.php:99, wpcftemplate/woocommerce/basic/wpneo-functions.php:111
+#: includes/woocommerce/dashboard/profile.php:99, wpcftemplate/woocommerce/basic/wpneo-functions.php:175
 msgid "Contact Info"
 msgstr ""
 
@@ -2024,50 +2162,54 @@ msgid "Fax:"
 msgstr ""
 
 #: includes/woocommerce/dashboard/profile.php:143
+msgid "Show my email, phone, fax and website on my public creator profile"
+msgstr ""
+
+#: includes/woocommerce/dashboard/profile.php:150
 msgid "Address:"
 msgstr ""
 
-#: includes/woocommerce/dashboard/profile.php:155
+#: includes/woocommerce/dashboard/profile.php:162
 msgid "Social Profile"
 msgstr ""
 
-#: includes/woocommerce/dashboard/profile.php:159
+#: includes/woocommerce/dashboard/profile.php:166
 msgid "Facebook:"
 msgstr ""
 
-#: includes/woocommerce/dashboard/profile.php:170
+#: includes/woocommerce/dashboard/profile.php:177
 msgid "Twitter:"
 msgstr ""
 
-#: includes/woocommerce/dashboard/profile.php:181
+#: includes/woocommerce/dashboard/profile.php:188
 msgid "VK:"
 msgstr ""
 
-#: includes/woocommerce/dashboard/profile.php:192
+#: includes/woocommerce/dashboard/profile.php:199
 msgid "Linkedin:"
 msgstr ""
 
-#: includes/woocommerce/dashboard/profile.php:203
+#: includes/woocommerce/dashboard/profile.php:210
 msgid "Pinterest:"
 msgstr ""
 
-#: includes/woocommerce/dashboard/rewards.php:104
+#: includes/woocommerce/dashboard/rewards.php:99
 msgid "There is no rewards selected by backer"
 msgstr ""
 
-#: includes/woocommerce/dashboard/rewards.php:39
+#: includes/woocommerce/dashboard/rewards.php:37
 msgid "Campaign Name / Reward Amount"
 msgstr ""
 
-#: includes/woocommerce/dashboard/rewards.php:64, wpcftemplate/woocommerce/basic/include/tabs/rewards-sidebar-form.php:67
+#: includes/woocommerce/dashboard/rewards.php:60, wpcftemplate/woocommerce/basic/include/tabs/rewards-sidebar-form.php:67
 msgid "Estimated Delivery"
 msgstr ""
 
-#: includes/woocommerce/dashboard/rewards.php:72
+#: includes/woocommerce/dashboard/rewards.php:68
 msgid "Backer info"
 msgstr ""
 
-#: includes/woocommerce/dashboard/rewards.php:92
+#: includes/woocommerce/dashboard/rewards.php:88
 msgid "View Details"
 msgstr ""
 
@@ -2075,47 +2217,47 @@ msgstr ""
 msgid "Add Update"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:19, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:194
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:20, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:150
 msgid "1W"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:25, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:195
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:26, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:151
 msgid "2W"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:32, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:196
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:33, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:152
 msgid "1M"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:39, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:197
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:40, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:153
 msgid "3M"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:46, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:198
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:47, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:154
 msgid "6M"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:54, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:199
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:55, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:155
 msgid "1Y"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:192
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:148
 msgid "Summary"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:206
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:162
 msgid "to"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:216
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:172
 msgid "Total Backed"
 msgstr ""
 
-#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:217
+#: includes/woocommerce/dashboard/wpcrowd-reports-chart.php:173
 msgid "Pledge Received"
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/author-campaigns.php:14
+#: wpcftemplate/woocommerce/basic/author-campaigns.php:16
 msgid "Campaigns by Author"
 msgstr ""
 
@@ -2123,47 +2265,51 @@ msgstr ""
 msgid "Campaigns by: "
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:93
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:98
+msgid "Profile not found."
+msgstr ""
+
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:137
 msgid " Campaigns"
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:93
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:137
 msgid " Loved campaigns"
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:98
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:142
 msgid "Profile Information"
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:105
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:149
 msgid "Portfolio"
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:113
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:158
 msgid "Email: "
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:116
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:161
 msgid "Phone: "
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:119
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:164
 msgid "Fax: "
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:123
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:168
 msgid "Website: "
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:126
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:171
 msgid "Contact Me"
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:131
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:196
 msgid "Social Link"
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/wpneo-functions.php:149
+#: wpcftemplate/woocommerce/basic/wpneo-functions.php:205
 msgid "About the campaign creator"
 msgstr ""
 
@@ -2179,23 +2325,27 @@ msgstr ""
 msgid "Short Story"
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:190
+#: wpcftemplate/woocommerce/basic/include/feature-image.php:41
+msgid "Placeholder"
+msgstr ""
+
+#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:75
 msgid "This campaign has been invalid or not started yet."
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:188
+#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:73
 msgid "The campaign is successful."
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:149, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:92, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:34
+#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:33
 msgid "Minimum amount is "
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:155, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:98, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:40
+#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:39
 msgid "Maximum amount is "
 msgstr ""
 
-#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:159, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:102, wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:44
+#: wpcftemplate/woocommerce/basic/include/fund-campaign-btn.php:43
 msgid "Put a valid number"
 msgstr ""
 
@@ -2233,10 +2383,6 @@ msgstr ""
 
 #: wpcftemplate/woocommerce/basic/include/tabs/baker-list-tab.php:13
 msgid "Donate Amount"
-msgstr ""
-
-#: wpcftemplate/woocommerce/basic/include/tabs/baker-list-tab.php:40, wpcftemplate/woocommerce/basic/include/tabs/baker-list-tab.php:36
-msgid "Anonymous"
 msgstr ""
 
 #: wpcftemplate/woocommerce/basic/include/tabs/rewards-sidebar-form.php:48
