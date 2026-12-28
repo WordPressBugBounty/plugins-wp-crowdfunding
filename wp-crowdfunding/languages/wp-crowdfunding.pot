@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-09 07:38+0000\n"
+"POT-Creation-Date: 2026-12-28 09:50+0000\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -62,93 +62,303 @@ msgstr ""
 msgid "The selected reward requires a pledge of at least %s."
 msgstr ""
 
-#: includes/Gutenberg.php:70
+#: includes/GrowfundCleanupGuard.php:38
+msgid "Only a full administrator can do this."
+msgstr ""
+
+#: includes/Gutenberg.php:93, includes/MigrateIntoGrowfund.php:232, includes/MigrateIntoGrowfund.php:283, includes/MigrateIntoGrowfund.php:474
 msgid "WP Crowdfunding"
 msgstr ""
 
-#: includes/Initial_Setup.php:321, includes/Initial_Setup.php:351
+#: includes/Initial_Setup.php:337, includes/Initial_Setup.php:367
 msgid "Thanks for using WP Crowdfunding"
 msgstr ""
 
-#: includes/Initial_Setup.php:325, includes/Initial_Setup.php:355
+#: includes/Initial_Setup.php:341, includes/Initial_Setup.php:371
 msgid "You must have"
 msgstr ""
 
-#: includes/Initial_Setup.php:327, includes/Initial_Setup.php:357, includes/Initial_Setup.php:435
+#: includes/Initial_Setup.php:343, includes/Initial_Setup.php:373, includes/Initial_Setup.php:451, includes/growfund-migration/Environment.php:33
 msgid "WooCommerce"
 msgstr ""
 
-#: includes/Initial_Setup.php:328, includes/Initial_Setup.php:358
+#: includes/Initial_Setup.php:344, includes/Initial_Setup.php:374
 msgid "installed and activated on this website in order to use WP Crowdfunding."
 msgstr ""
 
-#: includes/Initial_Setup.php:331, includes/Initial_Setup.php:361
+#: includes/Initial_Setup.php:347, includes/Initial_Setup.php:377
 msgid "Learn more about WP Crowdfunding"
 msgstr ""
 
-#: includes/Initial_Setup.php:334
+#: includes/Initial_Setup.php:350
 msgid "Activate WooCommerce"
 msgstr ""
 
-#: includes/Initial_Setup.php:364
+#: includes/Initial_Setup.php:380
 msgid "Install WooCommerce"
 msgstr ""
 
 #. translators: %s: plugin name and version
-#: includes/Initial_Setup.php:420
+#: includes/Initial_Setup.php:436
 msgid "Installing Plugin: %s"
 msgstr ""
 
-#: includes/Initial_Setup.php:433
+#: includes/Initial_Setup.php:449
 msgid "Your"
 msgstr ""
 
-#: includes/Initial_Setup.php:436
+#: includes/Initial_Setup.php:452
 msgid "version is below then 3.0, please update."
 msgstr ""
 
-#: includes/MigrateIntoGrowfund.php:245
-msgid "IMPORTANT NOTICE"
+#: includes/MigrateIntoGrowfund.php:233
+msgid "Home"
 msgstr ""
 
-#: includes/MigrateIntoGrowfund.php:249
-msgid "WP Crowdfunding is now Growfund."
-msgstr ""
-
-#: includes/MigrateIntoGrowfund.php:252
-msgid "To keep receiving updates and support, please migrate to Growfund."
-msgstr ""
-
-#: includes/MigrateIntoGrowfund.php:257
-msgid "Learn more"
-msgstr ""
-
-#: includes/MigrateIntoGrowfund.php:267
-msgid "Here’s what will happen when you migrate:"
-msgstr ""
-
-#: includes/MigrateIntoGrowfund.php:273
-msgid "Growfund will be automatically installed."
-msgstr ""
-
-#: includes/MigrateIntoGrowfund.php:279
-msgid "WP Crowdfunding will be deactivated."
-msgstr ""
-
-#: includes/MigrateIntoGrowfund.php:285
-msgid "Our support team will assist you throughout your journey."
-msgstr ""
-
-#: includes/MigrateIntoGrowfund.php:292
-msgid "I have backed up my site & agree to the consents above."
-msgstr ""
-
-#: includes/MigrateIntoGrowfund.php:301
+#: includes/MigrateIntoGrowfund.php:243, includes/MigrateIntoGrowfund.php:244, includes/MigrateIntoGrowfund.php:414, includes/MigrateIntoGrowfund.php:481, includes/MigrateIntoGrowfund.php:534, includes/growfund-migration/views/modal-growfund-migration.php:16
 msgid "Migrate to Growfund"
 msgstr ""
 
-#: includes/MigrateIntoGrowfund.php:305
-msgid "Not ready yet"
+#: includes/MigrateIntoGrowfund.php:277, includes/MigrateIntoGrowfund.php:277, includes/views/growfund-undo.php:10
+msgid "Undo the migration"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:282, includes/MigrateIntoGrowfund.php:302
+msgid "Delete old data"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:346
+msgid "Working…"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:347
+msgid "Stopped here"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:348, includes/growfund-migration/EraseCrowdfundingData.php:137
+msgid "of"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:349, includes/growfund-migration/EraseCrowdfundingData.php:140
+msgid "skipped"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:350
+msgid "The connection was lost. Check your internet and try again."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:351
+msgid "Your server returned an unexpected response. Try again."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:352
+msgid "Some records could not be moved."
+msgstr ""
+
+#. translators: %d: number of contributions
+#: includes/MigrateIntoGrowfund.php:354
+msgid "Growfund already holds %d contributions that this setup would hide. Continue?"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:355
+msgid "Copy details"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:356
+msgid "Copied"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:402, includes/MigrateIntoGrowfund.php:477
+msgid "WP Crowdfunding is now Growfund"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:404, includes/MigrateIntoGrowfund.php:478
+msgid "As part of our rebranding, all future development and updates will continue under Growfund. WP Crowdfunding will no longer receive updates."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:407, includes/MigrateIntoGrowfund.php:479
+msgid "Easily migrate your existing campaigns and contributions to Growfund while keeping your original data intact."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:408, includes/MigrateIntoGrowfund.php:482
+msgid "Read the announcement"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:408, includes/MigrateIntoGrowfund.php:482, includes/MigrateIntoGrowfund.php:526
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:414, includes/MigrateIntoGrowfund.php:481
+msgid "Continue migration"
+msgstr ""
+
+#. translators: %d: days
+#: includes/MigrateIntoGrowfund.php:416
+msgid "Hide this for %d days"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:418
+msgid "Remind me later"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:456
+msgid "Migration guide"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:457
+msgid "Announcement"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:526
+msgid "WP Crowdfunding is Growfund now"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:535
+msgid "Growfund (formerly WP Crowdfunding) replaces this plugin. It takes a few minutes and your site stays online."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:537, includes/register_api_hook.php:194, shortcode/Dashboard.php:99, includes/blocks/Dashboard.php:129, includes/views/growfund-housekeeping.php:21, includes/growfund-migration/steps/Campaign_Step.php:64, wpcftemplate/woocommerce/basic/include/creator-info.php:28
+msgid "Campaigns"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:538, includes/register_api_hook.php:156, shortcode/Dashboard.php:61, includes/blocks/Dashboard.php:86, includes/woocommerce/dashboard/investment.php:33, includes/woocommerce/dashboard/investment.php:111, includes/woocommerce/dashboard/order.php:34, wpcftemplate/woocommerce/basic/include/tabs/rewards-sidebar-form.php:12
+msgid "Rewards"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:539
+msgid "Contributions"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:542
+msgid "Safe to try."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:542
+msgid "Your data is copied. The originals stay until you delete them."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:543
+msgid "What moves."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:543
+msgid "Campaigns, rewards, contributions, comments, bookmarks and wallet records."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:544
+msgid "Your orders."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:544
+msgid "Each order is copied. WooCommerce lists it once; the originals stay hidden until you delete the old data."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:547
+msgid "Raised amounts."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:549
+msgid "What changes."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:550
+msgid "Growfund is set up for donations, like your campaigns."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:550
+msgid "Growfund is set up for rewards, like your campaigns."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:551
+msgid "WP Crowdfunding gets no new features and will leave WordPress.org."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:553
+msgid "Growfund is installed from WordPress.org when you start."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:557
+msgid "Undo this migration instead"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:560
+msgid "Read the migration guide"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:561, includes/register_api_hook.php:882, shortcode/Registration.php:143, shortcode/Submit_Form.php:674, includes/blocks/Registration.php:229, includes/woocommerce/dashboard/contact.php:287, includes/woocommerce/dashboard/dashboard.php:119, includes/woocommerce/dashboard/password.php:39, includes/woocommerce/dashboard/profile.php:231
+msgid "Cancel"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:562
+msgid "Resume migration"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:562
+msgid "Start safe migration"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:570, includes/MigrateIntoGrowfund.php:570
+msgid "Migrating to Growfund"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:570
+msgid "The migration did not finish"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:571, includes/MigrateIntoGrowfund.php:571
+msgid "Please keep this page open."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:571
+msgid "Your original data is untouched."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:573
+msgid "Set up Growfund"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:576
+msgid "What went wrong"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:579
+msgid "Try again"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:580
+msgid "Try again picks up where it stopped."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:589
+msgid "You are now on Growfund"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:590
+msgid "Your campaigns, rewards and contributions are now in Growfund."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:593
+msgid "Your originals are still here."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:593
+msgid "Check your campaigns in Growfund. When everything works as you expect, delete the old data from WP Crowdfunding → Delete old data."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:595
+msgid "WP Crowdfunding Pro was switched off."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:595
+msgid "It works with WP Crowdfunding, which Growfund replaces. Growfund Pro is a separate plugin with its own license, for the Pro-only screens."
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:595
+msgid "About Growfund Pro"
+msgstr ""
+
+#: includes/MigrateIntoGrowfund.php:599
+msgid "Open Growfund"
 msgstr ""
 
 #: includes/register_api_hook.php:17
@@ -187,16 +397,12 @@ msgstr ""
 msgid "Pledges Received"
 msgstr ""
 
-#: includes/register_api_hook.php:146, shortcode/Dashboard.php:51, includes/blocks/Dashboard.php:76, includes/woocommerce/Account_Dashboard.php:49
+#: includes/register_api_hook.php:146, shortcode/Dashboard.php:51, includes/blocks/Dashboard.php:76, includes/woocommerce/Account_Dashboard.php:49, includes/growfund-migration/steps/Bookmark_Step.php:36
 msgid "Bookmarks"
 msgstr ""
 
 #: includes/register_api_hook.php:151, shortcode/Dashboard.php:56, includes/blocks/Dashboard.php:81
 msgid "Password"
-msgstr ""
-
-#: includes/register_api_hook.php:156, shortcode/Dashboard.php:61, includes/blocks/Dashboard.php:86, includes/woocommerce/dashboard/investment.php:33, includes/woocommerce/dashboard/investment.php:111, includes/woocommerce/dashboard/order.php:34, wpcftemplate/woocommerce/basic/include/tabs/rewards-sidebar-form.php:12
-msgid "Rewards"
 msgstr ""
 
 #: includes/register_api_hook.php:188, shortcode/Dashboard.php:93, includes/blocks/Dashboard.php:123
@@ -205,10 +411,6 @@ msgstr ""
 
 #: includes/register_api_hook.php:191, shortcode/Dashboard.php:96, includes/blocks/Dashboard.php:126
 msgid "Logout"
-msgstr ""
-
-#: includes/register_api_hook.php:194, shortcode/Dashboard.php:99, includes/blocks/Dashboard.php:129, wpcftemplate/woocommerce/basic/include/creator-info.php:28
-msgid "Campaigns"
 msgstr ""
 
 #: includes/register_api_hook.php:200, shortcode/Dashboard.php:105, includes/blocks/Dashboard.php:135
@@ -551,43 +753,39 @@ msgstr ""
 msgid "Submit campaign"
 msgstr ""
 
-#: includes/register_api_hook.php:882, shortcode/Registration.php:143, shortcode/Submit_Form.php:674, includes/blocks/Registration.php:229, includes/woocommerce/dashboard/contact.php:287, includes/woocommerce/dashboard/dashboard.php:119, includes/woocommerce/dashboard/password.php:39, includes/woocommerce/dashboard/profile.php:231
-msgid "Cancel"
-msgstr ""
-
-#: settings/Admin_Menu.php:168, settings/Admin_Menu.php:174
+#: settings/Admin_Menu.php:177, settings/Admin_Menu.php:183
 msgid "Add-ons"
 msgstr ""
 
-#: settings/Admin_Menu.php:170
+#: settings/Admin_Menu.php:179
 msgid "Add-ons <span class=\"dashicons dashicons-star-filled\" style=\"color:#ef450b\"/>"
 msgstr ""
 
-#: settings/Admin_Menu.php:182, settings/Admin_Menu.php:183
+#: settings/Admin_Menu.php:191, settings/Admin_Menu.php:192
 msgid "Settings"
 msgstr ""
 
-#: settings/Admin_Menu.php:202, settings/tabs/Tab_General.php:26
+#: settings/Admin_Menu.php:211, settings/tabs/Tab_General.php:26
 msgid "General Settings"
 msgstr ""
 
-#: settings/Admin_Menu.php:206
+#: settings/Admin_Menu.php:215
 msgid "Style"
 msgstr ""
 
-#: settings/Admin_Menu.php:210
+#: settings/Admin_Menu.php:219
 msgid "Field Settings"
 msgstr ""
 
-#: settings/Admin_Menu.php:218, settings/tabs/Tab_Woocommerce.php:17
+#: settings/Admin_Menu.php:227, settings/tabs/Tab_Woocommerce.php:17
 msgid "WooCommerce Settings"
 msgstr ""
 
-#: settings/Admin_Menu.php:231
+#: settings/Admin_Menu.php:240
 msgid "Settings have been Saved."
 msgstr ""
 
-#: settings/Admin_Menu.php:270
+#: settings/Admin_Menu.php:288
 msgid "Reset Settings"
 msgstr ""
 
@@ -727,7 +925,7 @@ msgstr ""
 msgid "Website is not a valid URL"
 msgstr ""
 
-#: shortcode/Search.php:18, shortcode/Search.php:24, includes/blocks/Search.php:68, includes/blocks/Search.php:72, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:164
+#: shortcode/Search.php:18, shortcode/Search.php:24, includes/blocks/Search.php:69, includes/blocks/Search.php:73, includes/woocommerce/dashboard/wpcrowd-reports-chart.php:164
 msgid "Search"
 msgstr ""
 
@@ -753,6 +951,560 @@ msgstr ""
 
 #: addons/social-share/social-share.php:19
 msgid "Connect with more visitors by sharing your site with Social Share addon."
+msgstr ""
+
+#: includes/growfund-migration/Dormant.php:66
+msgid "WP Crowdfunding Pro was switched off. This site now runs on Growfund, which replaces it."
+msgstr ""
+
+#. translators: %s: WooCommerce version
+#: includes/growfund-migration/Environment.php:37
+msgid "Active (version %s)."
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:38
+msgid "WooCommerce must be active."
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:45
+msgid "Order storage"
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:55
+msgid "Growfund"
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:58
+msgid "Installed and active."
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:59
+msgid "Growfund is installed but not active."
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:59
+msgid "Growfund is not installed."
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:78
+msgid "Growfund database"
+msgstr ""
+
+#. translators: %s: list of missing tables/columns
+#: includes/growfund-migration/Environment.php:82
+msgid "Missing: %s. Update Growfund, then deactivate and reactivate it to create its tables."
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:83
+msgid "All required tables are present."
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:93
+msgid "Database engine"
+msgstr ""
+
+#. translators: %s: list of tables
+#: includes/growfund-migration/Environment.php:96
+msgid "These tables do not support transactions, so an interrupted batch cannot be rolled back on them: %s. Back up the database before migrating."
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:104
+msgid "Processing orders"
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:112
+msgid "Wallet data"
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:115
+msgid "WP Crowdfunding Pro wallet data will be migrated when Growfund Pro is available."
+msgstr ""
+
+#: includes/growfund-migration/Environment.php:116
+msgid "Wallet deposits or withdrawals exist but Growfund's wallet tables are missing. Deactivate and reactivate Growfund to create them; until then the wallet steps will need attention."
+msgstr ""
+
+#. translators: 1: number of orders, 2: amount
+#: includes/growfund-migration/Environment.php:138
+msgid "%1$d contribution is still \"Processing\" (%2$s). Growfund counts it as raised, WP Crowdfunding did not, so campaign totals may be higher."
+msgid_plural "%1$d contributions are still \"Processing\" (%2$s). Growfund counts them as raised, WP Crowdfunding did not, so campaign totals may be higher."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:68
+msgid "Erase Data"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:120
+msgid "Not started"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:121
+msgid "Running"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:122
+msgid "Paused"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:123
+msgid "Stopped by an error"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:124
+msgid "Finished with failed records"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:125
+msgid "Completed"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:127
+msgid "Loading…"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:128
+msgid "Installing and activating Growfund…"
+msgstr ""
+
+#. translators: %d: number of contributions
+#: includes/growfund-migration/EraseCrowdfundingData.php:130
+msgid "Growfund already has %d contributions in the other mode. They will be hidden while Growfund is in the selected mode. Continue?"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:131
+msgid "This permanently deletes the original WP Crowdfunding data. It cannot be undone. Continue?"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:132
+msgid "Go back to WP Crowdfunding? The copies the migration made in Growfund are removed. Your original data is not touched."
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:133
+msgid "Done. WP Crowdfunding is back."
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:134
+msgid "Deactivate WP Crowdfunding (and WP Crowdfunding Pro)?"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:135
+msgid "The request failed. Check your connection; the run resumes from where it stopped."
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:136
+msgid "Another batch is still running. Waiting…"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:138
+msgid "migrated"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:139
+msgid "removed"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:141
+msgid "failed"
+msgstr ""
+
+#. translators: %d: number of records
+#: includes/growfund-migration/EraseCrowdfundingData.php:143
+msgid "(%d new records to sync)"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:144
+msgid "(up to date)"
+msgstr ""
+
+#: includes/growfund-migration/EraseCrowdfundingData.php:145
+msgid "synced"
+msgstr ""
+
+#: includes/growfund-migration/Growfund.php:107
+msgid "Growfund must be active to migrate."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:130, includes/growfund-migration/Migration.php:199, includes/growfund-migration/Migration.php:242, includes/growfund-migration/Migration.php:347
+msgid "The migration is being rolled back. Let that finish first."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:133
+msgid "Choose donation or reward (pledge) mode."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:136
+msgid "The migration has already been completed."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:139
+msgid "Resolve the failed checks before migrating."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:143
+msgid "The migration has already been started. Use Resume to continue it."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:147
+msgid "The Growfund mode was chosen when the migration was first started and cannot be changed."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:159
+msgid "Could not create Growfund's WooCommerce product."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:166
+msgid "Growfund has no default fund. Deactivate and reactivate Growfund to recreate it."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:202
+msgid "Resolve the failed checks before resuming."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:211
+msgid "There is no paused or stopped migration to resume."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:245
+msgid "There are no failed records to retry."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:350
+msgid "The migration has not completed yet."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:354
+msgid "The Growfund mode of the migration is unknown."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:357
+msgid "Resolve the failed checks before syncing."
+msgstr ""
+
+#: includes/growfund-migration/Migration.php:360
+msgid "A sync is already in progress. Use Resume to continue it."
+msgstr ""
+
+#: includes/growfund-migration/Migration_Controller.php:43
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/growfund-migration/Migration_Controller.php:46
+msgid "Your session expired. Reload the page and try again."
+msgstr ""
+
+#: includes/growfund-migration/Migration_Controller.php:76
+msgid "Choose donation or reward (pledge) mode first."
+msgstr ""
+
+#: includes/growfund-migration/Migration_Controller.php:83
+msgid "Growfund could not be installed automatically. Install it from Plugins → Add New, then try again."
+msgstr ""
+
+#: includes/growfund-migration/Migration_Controller.php:89
+msgid "Growfund could not be activated. Activate it from the Plugins page, then try again."
+msgstr ""
+
+#: includes/growfund-migration/Migration_Controller.php:184
+msgid "You are not allowed to deactivate plugins."
+msgstr ""
+
+#: includes/growfund-migration/Migration_Controller.php:187
+msgid "Remove the original data first."
+msgstr ""
+
+#: includes/growfund-migration/Mode_Lock.php:63
+msgid "Donation-based"
+msgstr ""
+
+#: includes/growfund-migration/Mode_Lock.php:64
+msgid "Reward-based (pledges with rewards)"
+msgstr ""
+
+#. translators: %s: Growfund mode
+#: includes/growfund-migration/Mode_Lock.php:70
+msgid "The Growfund mode was not changed. It was set to \"%s\" when the WP Crowdfunding migration started and cannot be changed afterwards."
+msgstr ""
+
+#: includes/growfund-migration/Removal.php:128
+msgid "Finish the migration before removing the original data."
+msgstr ""
+
+#. translators: %s: confirmation word
+#: includes/growfund-migration/Removal.php:132
+msgid "Type %s to confirm."
+msgstr ""
+
+#: includes/growfund-migration/Removal.php:135
+msgid "Growfund must be active."
+msgstr ""
+
+#: includes/growfund-migration/Removal.php:138
+msgid "Removal is already running."
+msgstr ""
+
+#: includes/growfund-migration/Removal.php:141
+msgid "A sync is in progress. Finish it before removing the original data."
+msgstr ""
+
+#: includes/growfund-migration/Removal.php:144
+msgid "New WP Crowdfunding data was added after the migration. Run \"Sync new data\" first."
+msgstr ""
+
+#: includes/growfund-migration/Removal.php:147
+msgid "There is no WP Crowdfunding data left to remove."
+msgstr ""
+
+#: includes/growfund-migration/Rollback.php:66
+msgid "Growfund has to be active to go back."
+msgstr ""
+
+#: includes/growfund-migration/Rollback.php:69
+msgid "The old data has been deleted (or its deletion has started), so there is nothing to go back to. Restore a backup of your site instead."
+msgstr ""
+
+#: includes/growfund-migration/Rollback.php:74
+msgid "A migration is running. Pause it, or close its tab and try again in two minutes."
+msgstr ""
+
+#: includes/growfund-migration/Rollback.php:78
+msgid "Growfund could not be checked for new contributions, so going back is not offered. Reload this page to try again."
+msgstr ""
+
+#. translators: %s: number of contributions
+#: includes/growfund-migration/Rollback.php:82
+msgid "Growfund has received %s contribution of its own since the migration. Going back would delete it, so it is not offered."
+msgid_plural "Growfund has received %s contributions of its own since the migration. Going back would delete them, so it is not offered."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/growfund-migration/Rollback.php:205
+msgid "There is no migration to go back from."
+msgstr ""
+
+#: includes/growfund-migration/Rollback.php:405
+msgid "Some records could not be removed. Nothing else was changed; try again or contact support."
+msgstr ""
+
+#: includes/growfund-migration/Rollback.php:465
+msgid "Contributions and their orders"
+msgstr ""
+
+#: includes/growfund-migration/Rollback.php:466, includes/growfund-migration/steps/Wallet_Withdrawal_Step.php:33
+msgid "Withdrawal requests"
+msgstr ""
+
+#: includes/growfund-migration/Rollback.php:467
+msgid "Campaigns, rewards and comments"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:22
+msgid "Orders"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:23
+msgid "Wallet records"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:24
+msgid "Profile fields"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:28
+msgid "Campaigns and rewards"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:29
+msgid "Pledges and totals"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:30, includes/growfund-migration/steps/Contributor_Step.php:42
+msgid "Backers"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:34
+msgid "After the migration"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:35
+msgid "Look around in Growfund first. Happy with it? Delete the old data. Not happy? Roll back. Nothing changes until you choose."
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:43
+msgid "Check Growfund first"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:44
+msgid "Open each of these and make sure it looks as you expect."
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:55
+msgid "New since the migration"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:56
+msgid "Campaigns, orders and comments added to WP Crowdfunding after the move. Nothing is copied twice."
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:61
+msgid "Bring it over"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:62, includes/growfund-migration/views/modal-growfund-migration.php:35, includes/growfund-migration/views/tab-growfund-migration.php:55
+msgid "Resume"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:63, includes/growfund-migration/views/modal-growfund-migration.php:36, includes/growfund-migration/views/tab-growfund-migration.php:56
+msgid "Pause"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:64, includes/growfund-migration/views/tab-growfund-migration.php:57
+msgid "Retry failed"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:71
+msgid "Choose what happens next"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:74
+msgid "Keep Growfund"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:75
+msgid "Delete the old data"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:76
+msgid "This is permanent. Back up your site first."
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:85
+msgid "What is deleted and what stays"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:88, includes/growfund-migration/views/tab-growfund-migration.php:76
+msgid "Deleted"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:90
+msgid "The original contribution orders (their refunds and notes move to the Growfund copy)"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:91
+msgid "Crowdfunding products and their reviews"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:92
+msgid "Migrated wallet deposits and withdrawal requests"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:93
+msgid "Loved campaigns, profile phone and photo"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:94
+msgid "WP Crowdfunding pages (to the trash) and the Campaign Creator role"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:98
+msgid "Stays"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:100
+msgid "Everything in Growfund, including its copies of the orders"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:101
+msgid "User accounts, media files and shop categories"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:102
+msgid "Orders that also contain other products"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:103, includes/growfund-migration/views/tab-growfund-migration.php:89
+msgid "WP Crowdfunding settings"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:109
+msgid "Available once everything added since the migration has been brought over and no record has failed."
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:112
+msgid "I have checked my data in Growfund and I have a backup of my site."
+msgstr ""
+
+#. translators: %s: confirmation word
+#: includes/views/growfund-housekeeping.php:118
+msgid "Type %s"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:126, includes/growfund-migration/views/modal-growfund-migration.php:27, includes/growfund-migration/views/tab-growfund-migration.php:46, includes/growfund-migration/views/tab-growfund-migration.php:121
+msgid "Status:"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:129
+msgid "Delete old data permanently"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:141
+msgid "All tidy"
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:142
+msgid "The old data is gone. You can now switch off and delete WP Crowdfunding."
+msgstr ""
+
+#: includes/views/growfund-housekeeping.php:143, includes/growfund-migration/views/tab-growfund-migration.php:140
+msgid "Deactivate WP Crowdfunding"
+msgstr ""
+
+#: includes/views/growfund-rollback-card.php:8
+msgid "Something not working?"
+msgstr ""
+
+#: includes/views/growfund-rollback-card.php:9
+msgid "Rollback"
+msgstr ""
+
+#: includes/views/growfund-rollback-card.php:10
+msgid "If a campaign, order or total looks broken or missing in Growfund, go back to WP Crowdfunding. The copies the migration made are removed and your campaigns work as before."
+msgstr ""
+
+#: includes/views/growfund-rollback-card.php:12
+msgid "Your original data was never touched, so nothing is lost."
+msgstr ""
+
+#: includes/views/growfund-rollback-card.php:13
+msgid "Changes made in Growfund since the migration are discarded."
+msgstr ""
+
+#: includes/views/growfund-rollback-card.php:14
+msgid "Available until you delete the old data."
+msgstr ""
+
+#: includes/views/growfund-rollback-card.php:19
+msgid "Roll back to WP Crowdfunding"
+msgstr ""
+
+#: includes/views/growfund-rollback-done.php:8
+msgid "WP Crowdfunding is back"
+msgstr ""
+
+#: includes/views/growfund-rollback-done.php:9
+msgid "The copies in Growfund are gone and your campaigns work as before. You can migrate again whenever you like. Growfund is still switched on; switch it off from the Plugins page if you do not need it."
+msgstr ""
+
+#: includes/views/growfund-rollback-done.php:10
+msgid "WP Crowdfunding Pro was switched off by the migration. Switch it on again from the Plugins page."
+msgstr ""
+
+#: includes/views/growfund-rollback-done.php:11
+msgid "Open WP Crowdfunding"
+msgstr ""
+
+#: includes/views/growfund-undo.php:11
+msgid "The migration has not finished. You can continue it, or remove what it copied so far."
 msgstr ""
 
 #: includes/woocommerce/Account_Dashboard.php:44
@@ -1968,6 +2720,279 @@ msgstr ""
 
 #: addons/social-share/pages/tab-social-share.php:52
 msgid "Social Share Options."
+msgstr ""
+
+#: includes/growfund-migration/orders/Order_Storage_Strategy_Resolver.php:56
+msgid "WooCommerce must be active to read and write orders."
+msgstr ""
+
+#: includes/growfund-migration/orders/Order_Storage_Strategy_Resolver.php:66
+msgid "WooCommerce could not report its order storage."
+msgstr ""
+
+#: includes/growfund-migration/orders/Order_Storage_Strategy_Resolver.php:73
+msgid "WooCommerce uses High-Performance Order Storage, but its tables are missing."
+msgstr ""
+
+#: includes/growfund-migration/orders/Order_Storage_Strategy_Resolver.php:82
+msgid "High-Performance Order Storage (HPOS)"
+msgstr ""
+
+#: includes/growfund-migration/orders/Order_Storage_Strategy_Resolver.php:82
+msgid "WordPress posts storage"
+msgstr ""
+
+#: includes/growfund-migration/orders/Order_Storage_Strategy_Resolver.php:83
+msgid "compatibility mode (sync)"
+msgstr ""
+
+#: includes/growfund-migration/removal/Remove_Orders_Step.php:38
+msgid "Original orders"
+msgstr ""
+
+#: includes/growfund-migration/removal/Remove_Products_Step.php:36
+msgid "Crowdfunding products"
+msgstr ""
+
+#: includes/growfund-migration/removal/Remove_Settings_Step.php:44
+msgid "Pages & roles"
+msgstr ""
+
+#: includes/growfund-migration/removal/Remove_User_Meta_Step.php:43
+msgid "User profile data"
+msgstr ""
+
+#: includes/growfund-migration/removal/Remove_Wallet_Posts_Step.php:34
+msgid "Wallet deposits & withdrawals"
+msgstr ""
+
+#. translators: %d: product ID
+#: includes/growfund-migration/steps/Bookmark_Step.php:145, includes/growfund-migration/steps/Comment_Step.php:85, includes/growfund-migration/steps/Contribution_Step.php:162, includes/growfund-migration/steps/Wallet_Deposit_Step.php:90, includes/growfund-migration/steps/Wallet_Withdrawal_Step.php:101
+msgid "Campaign #%d has not been migrated yet."
+msgstr ""
+
+#. translators: %d: number of campaigns
+#: includes/growfund-migration/steps/Campaign_Step.php:650
+msgid "%d migrated campaigns are missing in Growfund."
+msgstr ""
+
+#: includes/growfund-migration/steps/Campaign_Step.php:654
+msgid "The number of migrated campaigns does not match the campaigns recorded by the migration."
+msgstr ""
+
+#: includes/growfund-migration/steps/Comment_Step.php:38
+msgid "Comments & reviews"
+msgstr ""
+
+#: includes/growfund-migration/steps/Comment_Step.php:175
+msgid "The number of migrated comments does not match the comments recorded by the migration."
+msgstr ""
+
+#: includes/growfund-migration/steps/Contribution_Status_Step.php:32
+msgid "Order status changes"
+msgstr ""
+
+#: includes/growfund-migration/steps/Contribution_Step.php:62
+msgid "Donations"
+msgstr ""
+
+#: includes/growfund-migration/steps/Contribution_Step.php:62
+msgid "Pledges"
+msgstr ""
+
+#: includes/growfund-migration/steps/Contribution_Step.php:106
+msgid "Growfund's WooCommerce product is missing."
+msgstr ""
+
+#: includes/growfund-migration/steps/Contribution_Step.php:110
+msgid "Growfund has no default fund."
+msgstr ""
+
+#: includes/growfund-migration/steps/Contribution_Step.php:201
+msgid "Migrated from WP Crowdfunding order #%d."
+msgstr ""
+
+#: includes/growfund-migration/steps/Contribution_Step.php:512
+msgid "Contributions could not be read back after inserting them."
+msgstr ""
+
+#: includes/growfund-migration/steps/Contribution_Step.php:544
+msgid "The number of migrated contributions does not match the contributions recorded by the migration."
+msgstr ""
+
+#. translators: %d: number of contributions
+#: includes/growfund-migration/steps/Contribution_Step.php:552
+msgid "%d migrated contributions are missing in Growfund."
+msgstr ""
+
+#. translators: %d: number of contributions
+#: includes/growfund-migration/steps/Contribution_Step.php:563
+msgid "%d migrated contributions are not linked to their WooCommerce order."
+msgstr ""
+
+#: includes/growfund-migration/steps/Contribution_Step.php:567
+msgid "Some migrated contributions have no WooCommerce order."
+msgstr ""
+
+#: includes/growfund-migration/steps/Contributor_Step.php:42
+msgid "Donors"
+msgstr ""
+
+#: includes/growfund-migration/steps/Profile_Step.php:38
+msgid "Profile phone & photo"
+msgstr ""
+
+#: includes/growfund-migration/steps/Wallet_Deposit_Step.php:37
+msgid "Wallet earnings"
+msgstr ""
+
+#: includes/growfund-migration/steps/Wallet_Summary_Step.php:30
+msgid "Wallet balances"
+msgstr ""
+
+#: includes/growfund-migration/steps/Withdrawal_Status_Step.php:31
+msgid "Withdrawal status changes"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:18
+msgid "Copies your campaigns, rewards, updates, comments, contributions and bookmarks into Growfund. Nothing is changed or deleted in your WP Crowdfunding data, so you can review everything in Growfund first."
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:23
+msgid "Checks"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:34
+msgid "Start migration"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:37
+msgid "Retry failed records"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:41, includes/growfund-migration/views/tab-growfund-migration.php:61, includes/growfund-migration/views/tab-growfund-migration.php:132
+msgid "Problems"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:46
+msgid "Verify the result"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:50
+msgid "Data"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:51
+msgid "In WP Crowdfunding"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:52
+msgid "In Growfund"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:53
+msgid "Skipped"
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:59
+msgid "Skipped records are ones that cannot be migrated: refunds, orders in other statuses such as drafts or trash, and records whose campaign no longer exists."
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:65
+msgid "Check your campaigns in Growfund. Once everything looks right, you can remove the original WP Crowdfunding data from Crowdfunding → Settings → Erase Data."
+msgstr ""
+
+#: includes/growfund-migration/views/modal-growfund-migration.php:70
+msgid "Close"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:29
+msgid "The migration to Growfund has not completed yet. Run it from the \"Migrate to Growfund\" notice on any other admin screen, for example the Dashboard."
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:30
+msgid "Go to the Dashboard"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:38, includes/growfund-migration/views/tab-growfund-migration.php:54
+msgid "Sync new data"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:40
+msgid "Brings over campaigns, orders, comments and wallet records added to WP Crowdfunding since the migration, and carries over later status changes of migrated orders and withdrawal requests. Records already in Growfund are never copied twice."
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:69
+msgid "Remove WP Crowdfunding data"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:71
+msgid "A separate, permanent step. Only do this after you have checked your data in Growfund and have a backup. Only records that were migrated are deleted; anything added since the migration must be synced first."
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:78
+msgid "The original crowdfunding orders (orders that also contain other products are kept)"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:79
+msgid "Crowdfunding products, with their meta, reviews and term links"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:80
+msgid "WP Crowdfunding Pro wallet deposits and withdrawal requests that were migrated"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:81
+msgid "Loved campaigns of users, and the profile phone and photo (now in Growfund)"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:82
+msgid "WP Crowdfunding pages (moved to the trash) and the Campaign Creator role"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:86
+msgid "Kept"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:88
+msgid "Everything in Growfund, including the new Growfund orders"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:90
+msgid "Media files (Growfund campaigns use them)"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:91
+msgid "User accounts, and product categories and tags shared with your shop"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:92
+msgid "Other WP Crowdfunding profile fields (bio, website, address, social links), which Growfund has no place for"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:93
+msgid "Crowdfunding products without a Growfund campaign, and orders that also contain other products"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:99
+msgid "Available once the migration has completed without failed records and everything added since has been synced."
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:106
+msgid "I have verified my data in Growfund and I have a backup of my site."
+msgstr ""
+
+#. translators: %s: confirmation word
+#: includes/growfund-migration/views/tab-growfund-migration.php:113
+msgid "Type %s to confirm:"
+msgstr ""
+
+#: includes/growfund-migration/views/tab-growfund-migration.php:128
+msgid "Remove data"
+msgstr ""
+
+#: includes/growfund-migration/writers/Wallet_Writer.php:39
+msgid "Growfund wallet tables are missing. Deactivate and reactivate Growfund to create them."
 msgstr ""
 
 #: includes/woocommerce/dashboard/bookmark.php:53
